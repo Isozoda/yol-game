@@ -1,0 +1,17 @@
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/GAToUnityCallbacks.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/MacroEnd.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/MacroHeaderBegin.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/MacroSourceBegin.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAApplication.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAConfiguration.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGADebug.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAEvents.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAInput.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGASoftKeyboard.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGASoftKeyboardCallbacks.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGATypes.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UGAVersion.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGACallbacks.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGAConfigurationCallbacks.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGAKeyEventCallbacks.h
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/UnityToGAMotionEventCallbacks.h

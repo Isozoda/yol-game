@@ -1,0 +1,2 @@
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt

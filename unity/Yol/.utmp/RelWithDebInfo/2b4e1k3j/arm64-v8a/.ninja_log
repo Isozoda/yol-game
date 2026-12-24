@@ -1,0 +1,19 @@
+# ninja log v5
+17	3949	1798005591531675993	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	83f85e0ba1f26d57
+24	3051	1798005590606884302	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	194c7e05de0884c8
+22	3666	1798005591245103093	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	c481c3253a3bc06
+18	2869	1798005590436055471	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	754c6a1e8c21a8ef
+19	2683	1798005590242950198	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	39ad4f79be818b76
+18	3302	1798005590880354876	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	2beefc80e96e0dc6
+3949	3993	1798005591586938700	/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2b4e1k3j/obj/arm64-v8a/libgame.so	9861f910eadd5d2b
+26	3029	1798005590601884024	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	60a91b0d8b634ee2
+27	3830	1798005591410170231	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	13576e1853212092
+18	2665	1798006594286392826	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	194c7e05de0884c8
+18	2672	1798006594258897342	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	39ad4f79be818b76
+19	2689	1798006594292208844	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	60a91b0d8b634ee2
+17	2714	1798006594336022623	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	2beefc80e96e0dc6
+17	2739	1798006594362897293	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	754c6a1e8c21a8ef
+19	2861	1798006594492966733	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	13576e1853212092
+18	3528	1798006595157954373	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	c481c3253a3bc06
+17	3755	1798006595389597530	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	83f85e0ba1f26d57
+3755	3809	1798006595451691070	/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2b4e1k3j/obj/arm64-v8a/libgame.so	9861f910eadd5d2b

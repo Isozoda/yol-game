@@ -1,0 +1,6 @@
+{
+  "name": "Yol.Game",
+  "rootNamespace": "Yol.Game",
+  "references": ["Yol.Core", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime", "UnityEngine.UI"],
+  "autoReferenced": true
+}

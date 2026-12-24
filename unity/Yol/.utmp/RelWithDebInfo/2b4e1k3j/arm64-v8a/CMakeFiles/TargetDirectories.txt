@@ -1,0 +1,5 @@
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/.utmp/RelWithDebInfo/2b4e1k3j/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/.utmp/RelWithDebInfo/2b4e1k3j/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/.utmp/RelWithDebInfo/2b4e1k3j/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/.utmp/RelWithDebInfo/2b4e1k3j/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/dushanbe/MyProjectsFromServer/GTA-YOL-TEST/unity/Yol/.utmp/RelWithDebInfo/2b4e1k3j/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

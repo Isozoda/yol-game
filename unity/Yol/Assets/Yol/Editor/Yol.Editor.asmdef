@@ -1,0 +1,6 @@
+{
+  "name": "Yol.Editor",
+  "rootNamespace": "Yol.EditorTools",
+  "references": ["Yol.Core", "Yol.Game", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "includePlatforms": ["Editor"]
+}

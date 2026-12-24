@@ -1,0 +1,7 @@
+{
+  "name": "com.yol.core",
+  "version": "1.0.0",
+  "displayName": "Yol Core",
+  "description": "Engine-independent game core for Yol: height field, roads, colliders, car and character simulation.",
+  "unity": "6000.0"
+}

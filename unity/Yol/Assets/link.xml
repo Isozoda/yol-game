@@ -1,0 +1,5 @@
+<linker>
+  <!-- The map classes are filled by JsonUtility through reflection; keep IL2CPP from stripping them. -->
+  <assembly fullname="Yol.Core" preserve="all"/>
+  <assembly fullname="Yol.Game" preserve="all"/>
+</linker>

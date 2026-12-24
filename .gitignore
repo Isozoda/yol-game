@@ -1,0 +1,24 @@
+bin/
+obj/
+data/raw/
+unity/Yol/Library/
+unity/Yol/Temp/
+unity/Yol/Logs/
+unity/Yol/UserSettings/
+unity/Yol/Builds/
+unity/Yol/Screenshots/
+*.csproj.user
+
+# large / generated
+dist/
+screenshots/
+unity/Yol/screenshots/
+unity/Yol/Screenshots/
+blender_out/
+.backup-before-polish/
+--debug.png
+*.apk
+*.aab
+*.mp4
+unity/Yol/Obj/
+unity/Yol/.vs/
