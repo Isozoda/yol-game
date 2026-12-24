@@ -11,11 +11,8 @@ unity/Yol/Screenshots/
 
 # large / generated
 dist/
-screenshots/
 unity/Yol/screenshots/
 unity/Yol/Screenshots/
-blender_out/
-.backup-before-polish/
 --debug.png
 *.apk
 *.aab
